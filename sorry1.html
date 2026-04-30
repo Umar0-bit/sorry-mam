@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sorry Image 💖</title>
+</head>
+
+<body style="margin:0;">
+
+<canvas id="canvas" width="800" height="600"></canvas>
+
+<script>
+let c = document.getElementById("canvas");
+let ctx = c.getContext("2d");
+
+// Background (pink)
+ctx.fillStyle = "pink";
+ctx.fillRect(0, 0, 800, 600);
+
+// Big emoji
+ctx.font = "120px Arial";
+ctx.textAlign = "center";
+ctx.fillText("😭", 400, 150);
+
+// Main text
+ctx.font = "bold 40px Arial";
+ctx.fillStyle = "darkred";
+ctx.fillText("I AM REALLY SORRY", 400, 260);
+ctx.fillText("PLEASE FORGIVE ME 💔", 400, 320);
+
+// Small emojis row
+ctx.font = "40px Arial";
+ctx.fillText("😢 💔 😞 😭 🥺 😔 💔", 400, 400);
+
+// Extra text
+ctx.font = "25px Arial";
+ctx.fillStyle = "blue";
+ctx.fillText("You mean a lot to me 💙", 400, 470);
+
+</script>
+
+</body>
+</html>
